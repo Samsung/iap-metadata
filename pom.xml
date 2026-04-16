@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.samsung.developer.iap</groupId>
+    <artifactId>iap</artifactId>
+    <version>6.5.2</version>
+    <packaging>aar</packaging>
+
+    <name>Samsung IAP SDK</name>
+    <description>Samsung IAP SDK for Android. This metadata repository manages deployment configurations.</description>
+    <url>https://developer.samsung.com/iap</url>
+
+    <licenses>
+        <license>
+            <name>Samsung IAP License Agreement</name>
+            <url>https://developer.samsung.com/iap/terms/license-agreement.txt</url>
+            <distribution>repo</distribution>
+        </license>
+		<license>
+            <name>Apache License 2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <id>samsung_iap_developer</id>popop
+            <name>Samsung IAP Developers</name>
+            <email>plasma@samsung.com</email>
+            <organization>Samsung Electronics</organization>
+            <organizationUrl>https://developer.samsung.com</organizationUrl>
+        </developer>
+    </developers>
+
+    <scm>
+          <connection>scm:git:https://github.com/samsung/iap-metadata.git</connection>
+          <developerConnection>scm:git:git@github.com:samsung/iap-metadata.git</developerConnection>
+          <url>https://github.com/samsung/iap-metadata</url>
+    </scm>
+
+    <dependencies>
+        </dependencies>
+
+</project>

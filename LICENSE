@@ -1,0 +1,21 @@
+SAMSUNG IAP SDK LICENSE DASHBOARD
+
+This SDK is governed by multiple licenses. Please refer to the specific agreements below based on your usage.
+
+1. SDK SERVICE & BINARY USAGE
+The usage of Samsung In-App Purchase (IAP) services and the SDK binary is primarily governed by the Samsung IAP License Agreement.
+- Samsung IAP License Agreement: https://developer.samsung.com/iap/terms/license-agreement.txt
+
+※ PRECEDENCE: For matters specific to the IAP SDK, the Samsung IAP License Agreement shall prevail over the general Samsung Developer EULA.
+
+2. GENERAL SDK USAGE
+General portal SDK and tool usage is subject to the Samsung Developer End User License Agreement (EULA).
+- Samsung Developer EULA: https://developer.samsung.com/end-user-license
+
+3. SOURCE CODE & METADATA
+The source code and repository metadata (including README.md and pom.xml) are licensed under the Apache License, Version 2.0.
+- Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0.txt
+
+---------------------------------------------------------------------------
+
+For the full text of each license, please visit the provided links above.

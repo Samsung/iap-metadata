@@ -10,7 +10,7 @@ This repository manages the distribution metadata and deployment configuration f
 
 - Group ID: `com.samsung.developer`
 - Artifact ID: `iap`
-- Latest Version: `6.5.2`
+- Latest Version: `6.6.0`
 
 ## Documentation
 

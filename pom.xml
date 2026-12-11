@@ -6,7 +6,7 @@
 
     <groupId>com.samsung.developer</groupId>
     <artifactId>iap</artifactId>
-    <version>6.5.2</version>
+    <version>6.6.0</version>
     <packaging>aar</packaging>
 
     <name>Samsung IAP SDK</name>
@@ -28,7 +28,7 @@
 
     <developers>
         <developer>
-            <id>samsung_iap_developer</id>popop
+            <id>samsung_iap_developer</id>
             <name>Samsung IAP Developers</name>
             <email>plasma@samsung.com</email>
             <organization>Samsung Electronics</organization>
